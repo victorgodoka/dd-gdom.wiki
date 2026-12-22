@@ -100,7 +100,8 @@ No. One HTML file is enough. See [Quick Start](Quick-Start).
 
 ### Can I use React, Vue, or Svelte?
 
-Yes. Any tool that builds to static files works. See [Using a Framework](Using-a-Framework).
+Yes. Any tool that builds to static files works. See [Using a Framework](Using-a-Framework), which has a
+complete [React with Vite](Using-a-Framework#react-with-vite) setup.
 
 ### Does hot reload work?
 
